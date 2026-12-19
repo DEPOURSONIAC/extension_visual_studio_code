@@ -4,15 +4,15 @@ This repository contains a script to automatically install my favorite VS Code e
 
 ## Files
 
-- `extension_VsCode_linux.sh.sh`: Linux installation script.
+- `extension_VsCode_linux.sh`: Linux installation script.
 
 ## Usage
 
 ### Linux
 
 ```bash
-chmod +x extension_VsCode_linux.sh.sh
-./extension_VsCode_linux.sh.sh
+chmod +x extension_VsCode_linux.sh
+./extension_VsCode_linux.sh
 ```
 
 ## Verification

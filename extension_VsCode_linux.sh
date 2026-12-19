@@ -3,10 +3,10 @@
 # This script installs my VS Code extensions on Linux.
 
 # Execution permissions:
-# chmod +x extension_VsCode_linux.sh.sh
+# chmod +x extension_VsCode_linux.sh
 
 # To run the script:
-# ./extension_VsCode_linux.sh.sh
+# ./extension_VsCode_linux.sh
 
 # To check if the VS Code is working:
 # code --version
