@@ -1,21 +1,21 @@
 # VS Code Extensions Installer
 
-Ce dépôt contient un script permettant d'installer automatiquement mes extensions VS Code préférées sous Linux.
+This repository contains a script to automatically install my favorite VS Code extensions on Linux.
 
-## Fichiers
+## Files
 
-* `extensionVsCodeLinux.sh` : Linux
+- `extension_VsCode_linux.sh.sh`: Linux installation script.
 
-## Utilisation
+## Usage
 
 ### Linux
 
 ```bash
-chmod +x extensionVsCodeLinux.sh
-./extensionVsCodeLinux.sh
+chmod +x extension_VsCode_linux.sh.sh
+./extension_VsCode_linux.sh.sh
 ```
 
-## Vérification
+## Verification
 
 ```bash
 code --version
